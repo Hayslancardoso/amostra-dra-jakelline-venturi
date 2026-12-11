@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Minha área · Dra. Jakelline Venturi · Império Facial</title>
+<meta name="description" content="Painel da paciente com plano de tratamento e retornos, e visão da doutora com Google Agenda conectado e notificações. Site demonstrativo.">
+<meta name="theme-color" content="#3E2F25">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300..700;1,9..40,400&family=DM+Serif+Display:ital@0;1&family=Great+Vibes&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<script>(function(){var q=location.search;if(/[?&]shot=1/.test(q))document.documentElement.classList.add('shot');if(!localStorage.getItem('jv_user')&&!/[?&]demo=1/.test(q))location.replace('login.html?volta='+encodeURIComponent(location.pathname.split('/').pop()||'index.html'))})()</script>
+</head>
+<body data-page="painel">
+<main>
+  <section class="sec-sm">
+    <div class="wrap">
+      <div class="painel-cab">
+        <div>
+          <p class="kicker">Minha área</p>
+          <h1 id="ola">Olá.</h1>
+          <p class="muted" id="painel-sub" style="margin:12px 0 0;max-width:54ch"></p>
+        </div>
+        <div class="abas" role="tablist">
+          <button type="button" role="tab" data-v="paciente"><span data-ic="user"></span>Painel da paciente</button>
+          <button type="button" role="tab" data-v="doutora"><span data-ic="bell"></span>Visão da doutora</button>
+        </div>
+      </div>
+
+      <!-- paciente -->
+      <div class="painel-grid" id="view-paciente">
+        <div class="card card-escuro c-8">
+          <div class="card-cab"><small>Plano de tratamento · 2026</small><span class="tag" style="background:rgba(245,240,230,.12);color:var(--creme)">Em andamento</span></div>
+          <div class="plano-hero">
+            <div class="anel"><svg viewBox="0 0 150 150" aria-hidden="true"><circle class="fundo" cx="75" cy="75" r="66"/><circle class="valor" id="anel-valor" cx="75" cy="75" r="66"/></svg><div class="txt"><span><b id="anel-num">0/6</b><small>etapas</small></span></div></div>
+            <div>
+              <h3 style="font-size:clamp(1.7rem,2.6vw,2.2rem)">Rejuvenescimento <em style="color:#E8B79E">natural</em></h3>
+              <p style="opacity:.8;margin:10px 0 20px;max-width:46ch">Toxina no terço superior, bioestimulador de colágeno em duas sessões e skinbooster. Plano montado na sua avaliação (exemplo).</p>
+              <div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn btn-claro btn-sm" href="agenda.html?serv=ret">Marcar retorno <span data-ic="arrow"></span></a><a class="btn btn-sm btn-linha" style="--fg:var(--creme);border-color:rgba(245,240,230,.35)" href="servicos.html">Ver procedimentos</a></div>
+            </div>
+          </div>
+        </div>
+        <div class="card card-salvia c-4">
+          <div class="card-cab"><small>Próximo retorno</small><span data-ic="cal"></span></div>
+          <div id="prox-box" style="display:flex;gap:16px;align-items:center"></div>
+          <a class="btn btn-sm btn-bloco" id="prox-gcal" href="#" target="_blank" rel="noopener" style="margin-top:22px"><span data-gcal></span>Adicionar ao Google Agenda</a>
+          <button class="btn btn-sm btn-linha btn-bloco" type="button" data-chat style="margin-top:10px">Remarcar pela conversa</button>
+        </div>
+        <div class="card c-7">
+          <div class="card-cab"><h3>Etapas do plano</h3><small>6 etapas</small></div>
+          <ol class="etapas-plano" id="etapas"></ol>
+        </div>
+        <div class="card c-5">
+          <div class="card-cab"><h3>Retornos</h3><small>Próximos 60 dias</small></div>
+          <ul class="lista-ret" id="retornos"></ul>
+        </div>
+        <div class="card c-5">
+          <div class="card-cab"><h3>Cuidados da semana</h3><small>Checklist</small></div>
+          <div class="cuidados" id="cuidados"></div>
+        </div>
+        <div class="card c-7">
+          <div class="card-cab"><h3>Agendados pelo site</h3><a class="link-seta" href="agenda.html">Novo horário <span data-ic="arrow"></span></a></div>
+          <div id="meus"></div>
+        </div>
+      </div>
+
+      <!-- doutora -->
+      <div class="painel-grid" id="view-doutora" hidden>
+        <div class="card kpi c-3"><small class="folio">Pacientes hoje</small><b id="kpi-hoje">0</b><span class="var">+2 em relação a ontem*</span></div>
+        <div class="card kpi c-3"><small class="folio">Atendimentos na semana</small><b>38</b><span class="var">+12% no mês*</span></div>
+        <div class="card kpi c-3"><small class="folio">Nota no Google</small><b>5,0</b><span class="var real">233 avaliações · dado público</span></div>
+        <div class="card kpi c-3"><small class="folio">Agendados pelo site</small><b id="kpi-site">14</b><span class="var">neste mês*</span></div>
+
+        <div class="card c-7 gcal-card" id="gcal-card">
+          <div class="gcal-grid">
+            <div>
+              <div class="gcal-logo"><span class="gq"><span data-gcal></span></span><div><h3>Google Agenda</h3><small class="muted">Agenda do consultório</small></div></div>
+              <div class="status" id="gcal-status"></div>
+              <p class="muted" style="font-size:14.5px;margin:0">Com a agenda conectada, cada horário marcado no site entra no Google Agenda da doutora e vira aviso no celular, com lembrete para a paciente 24 h antes.</p>
+              <ul class="lista-check">
+                <li><span data-ic="check"></span>Novos agendamentos entram sozinhos</li>
+                <li><span data-ic="check"></span>Horários ocupados ficam bloqueados no site</li>
+                <li><span data-ic="check"></span>Lembrete automático 24 h antes</li>
+              </ul>
+              <div style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn btn-sm" type="button" id="gcal-btn">Conectar Google Agenda</button><button class="btn btn-sm btn-linha" type="button" id="simular"><span data-ic="plus"></span>Simular novo agendamento</button></div>
+            </div>
+            <div class="celular" aria-label="Prévia das notificações no celular"><div class="tela"><div class="hora" id="cel-hora">09:41</div><div class="data" id="cel-data"></div><div id="pushes"></div></div></div>
+          </div>
+        </div>
+        <div class="card c-5">
+          <div class="card-cab"><h3>Notificações</h3><button class="link-seta" type="button" id="ler-todas" style="background:none;border:0;padding:0 0 4px;font-size:14px">Marcar como lidas</button></div>
+          <ul class="notifs" id="notifs"></ul>
+        </div>
+        <div class="card card-escuro c-6">
+          <div class="card-cab"><h3>Agenda de hoje</h3><small id="hoje-n">0 pacientes</small></div>
+          <ul class="dia-agenda" id="dia-agenda"></ul>
+        </div>
+        <div class="card c-6">
+          <div class="card-cab"><h3>Semana</h3><small>Atendimentos por dia*</small></div>
+          <div class="barras">
+            <div data-dow="1"><i style="--h:62%"></i><span>SEG</span></div>
+            <div data-dow="2"><i style="--h:78%"></i><span>TER</span></div>
+            <div data-dow="3"><i style="--h:54%"></i><span>QUA</span></div>
+            <div data-dow="4"><i style="--h:88%"></i><span>QUI</span></div>
+            <div data-dow="5"><i style="--h:70%"></i><span>SEX</span></div>
+            <div data-dow="6"><i style="--h:36%"></i><span>SÁB</span></div>
+          </div>
+          <div class="mini-stats"><div><b>92%</b><span>voltam para o retorno*</span></div><div><b>58%</b><span>agendam pelo WhatsApp*</span></div><div><b>2%</b><span>de faltas no mês*</span></div></div>
+          <p class="nota-rodape">*Números ilustrativos desta demonstração.</p>
+        </div>
+        <div class="card c-12">
+          <div class="card-cab"><h3>Próximas pacientes</h3><small>Nomes fictícios</small></div>
+          <div class="tabela-wrap"><table class="tabela"><thead><tr><th>Paciente</th><th>Procedimento</th><th>Quando</th><th>Origem</th><th>Status</th><th></th></tr></thead><tbody id="prox-pac"></tbody></table></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<script src="js/app.js"></script>
+</body>
+</html>

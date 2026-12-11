@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Entrar · Dra. Jakelline Venturi · Império Facial</title>
+<meta name="description" content="Área da paciente da Dra. Jakelline Venturi: agende, acompanhe seu plano de tratamento e seus retornos. Site demonstrativo.">
+<meta name="theme-color" content="#3E2F25">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300..700;1,9..40,400&family=DM+Serif+Display:ital@0;1&family=Great+Vibes&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<script>if(/[?&]shot=1/.test(location.search))document.documentElement.classList.add('shot')</script>
+</head>
+<body data-page="login">
+<main class="login">
+  <section class="login-foto">
+    <img class="bg" src="img/login.webp" alt="">
+    <div class="conteudo">
+      <img class="logo-l" src="img/logo-claro.png" alt="Império Facial · Dra. Jakelline Venturi · harmonização facial">
+      <div>
+        <blockquote>“Cuidar do rosto é cuidar de <em>como você se sente</em> ao se olhar.”</blockquote>
+        <div class="nota"><b>5,0</b><span><span style="color:#E8B79E;letter-spacing:2px">★★★★★</span><br>233 avaliações no Google</span></div>
+        <p class="legenda">Imagem ilustrativa · banco de imagens Unsplash</p>
+      </div>
+    </div>
+  </section>
+  <section class="login-form">
+    <div class="caixa">
+      <p class="kicker">Área da paciente</p>
+      <h1>Bem-vinda de <em>volta</em>.</h1>
+      <p class="sub">Entre para agendar, acompanhar o seu plano de tratamento e ver os próximos retornos.</p>
+      <div class="perfil-escolha" role="radiogroup" aria-label="Tipo de acesso">
+        <label><input type="radio" name="perfil" value="paciente" checked>Sou paciente</label>
+        <label><input type="radio" name="perfil" value="doutora">Sou a doutora</label>
+      </div>
+      <form id="form-login" novalidate>
+        <div class="campo"><label for="nome">Nome</label><input id="nome" name="nome" autocomplete="name" placeholder="Como podemos te chamar?"><span class="erro-msg"></span></div>
+        <div class="campo"><label for="email">E-mail</label><input id="email" name="email" type="email" autocomplete="email" placeholder="nome@email.com"><span class="erro-msg"></span></div>
+        <div class="campo"><label for="senha">Senha</label>
+          <div class="senha-wrap"><input id="senha" name="senha" type="password" autocomplete="new-password" placeholder="Mínimo de 6 caracteres"><button type="button" id="ver-senha" aria-label="Mostrar senha"><span data-ic="eye"></span></button></div>
+          <div class="forca" aria-hidden="true"><i></i><i></i><i></i><i></i></div><small id="forca-txt" class="muted" style="font-size:12.5px"></small>
+          <span class="erro-msg"></span>
+        </div>
+        <button class="btn btn-bloco" type="submit">Entrar na minha área <span data-ic="arrow"></span></button>
+      </form>
+      <p class="aviso"><span data-ic="lock"></span><span>Demonstração: nome, e-mail e senha ficam só neste navegador. Nada é enviado a servidor algum.</span></p>
+    </div>
+    <p class="rodape-l">Site demonstrativo · dados fictícios</p>
+  </section>
+</main>
+<script src="js/app.js"></script>
+</body>
+</html>

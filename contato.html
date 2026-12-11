@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contato · Dra. Jakelline Venturi · Império Facial</title>
+<meta name="description" content="Fale com a equipe da Dra. Jakelline Venturi em Joinville/SC. Atendimento com hora marcada, de segunda a sábado. Site demonstrativo.">
+<meta name="theme-color" content="#3E2F25">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300..700;1,9..40,400&family=DM+Serif+Display:ital@0;1&family=Great+Vibes&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<script>(function(){var q=location.search;if(/[?&]shot=1/.test(q))document.documentElement.classList.add('shot');if(!localStorage.getItem('jv_user')&&!/[?&]demo=1/.test(q))location.replace('login.html?volta='+encodeURIComponent(location.pathname.split('/').pop()||'index.html'))})()</script>
+</head>
+<body data-page="contato">
+<main>
+  <section class="hero-int">
+    <div class="wrap">
+      <div class="folio"><span>Contato</span><span>Joinville · Santa Catarina</span></div>
+      <div class="hero-split">
+        <h1><span class="split-linha"><span>Vamos</span></span><span class="split-linha"><span style="--d:.1s"><em>conversar</em>?</span></span></h1>
+        <p class="lead reveal">Atendimento só com hora marcada. Mande a sua dúvida pelo formulário ou abra a conversa: a equipe responde em horário comercial.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" style="padding-top:0">
+    <div class="wrap contato-grid">
+      <div class="reveal">
+        <div class="info-lista">
+          <div><i class="ic-b"><span data-ic="chat"></span></i><div><b>WhatsApp</b><span>Hoje o atendimento é por WhatsApp. <button type="button" data-chat>Abrir conversa simulada</button></span></div></div>
+          <div><i class="ic-b"><span data-ic="ig"></span></i><div><b>Instagram</b><span>Bastidores, resultados e dicas. <button type="button" data-ig>Ver perfil</button></span></div></div>
+          <div><i class="ic-b"><span data-ic="pin"></span></i><div><b>Endereço</b><span>Joinville/SC · endereço ilustrativo, enviado na confirmação do horário</span></div></div>
+          <div><i class="ic-b"><span data-ic="star"></span></i><div><b>5,0 no Google</b><span>233 avaliações de pacientes (dado público)</span></div></div>
+        </div>
+        <h3 style="font-size:1.6rem;margin:36px 0 10px">Horários</h3>
+        <table class="horarios">
+          <tr><td>Segunda a sexta</td><td>9h às 19h30</td></tr>
+          <tr><td>Sábado</td><td>9h às 13h</td></tr>
+          <tr><td>Domingo e feriados</td><td>Fechado</td></tr>
+        </table>
+        <div class="mapa-emb"><iframe title="Mapa de Joinville/SC" src="https://www.google.com/maps?q=Joinville,+SC&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+      </div>
+      <div class="form-card reveal" style="--d:.1s">
+        <p class="kicker">Formulário</p>
+        <h2 class="t-md" style="margin-bottom:24px">Mande a sua <em>mensagem</em>.</h2>
+        <form id="form-contato" novalidate>
+          <div class="campo"><label for="c-nome">Nome</label><input id="c-nome" autocomplete="name"><span class="erro-msg">Digite seu nome.</span></div>
+          <div class="campo"><label for="c-email">E-mail</label><input id="c-email" type="email" autocomplete="email"><span class="erro-msg">Digite um e-mail válido.</span></div>
+          <div class="campo"><label for="c-assunto">Assunto</label>
+            <select id="c-assunto"><option>Dúvida sobre procedimento</option><option>Primeira consulta</option><option>Remarcar horário</option><option>Pós-procedimento</option><option>Outro assunto</option></select></div>
+          <div class="campo"><label for="c-msg">Mensagem</label><textarea id="c-msg" placeholder="Conte um pouco sobre o que você procura…"></textarea><span class="erro-msg">Escreva pelo menos 10 caracteres.</span></div>
+          <button class="btn btn-terra btn-bloco" type="submit">Enviar mensagem <span data-ic="send"></span></button>
+          <p class="muted" style="font-size:12.5px;margin:14px 0 0">Demonstração: a mensagem não sai do navegador. Ela aparece nas notificações do painel da doutora.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+<script src="js/app.js"></script>
+</body>
+</html>

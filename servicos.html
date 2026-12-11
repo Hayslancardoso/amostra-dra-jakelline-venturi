@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Procedimentos e valores · Dra. Jakelline Venturi · Império Facial</title>
+<meta name="description" content="Toxina botulínica, preenchedores, bioestimuladores e protocolos de pele em Joinville/SC. Monte o seu plano e agende online. Valores demonstrativos.">
+<meta name="theme-color" content="#3E2F25">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300..700;1,9..40,400&family=DM+Serif+Display:ital@0;1&family=Great+Vibes&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<script>(function(){var q=location.search;if(/[?&]shot=1/.test(q))document.documentElement.classList.add('shot');if(!localStorage.getItem('jv_user')&&!/[?&]demo=1/.test(q))location.replace('login.html?volta='+encodeURIComponent(location.pathname.split('/').pop()||'index.html'))})()</script>
+</head>
+<body data-page="servicos">
+<main>
+  <section class="hero-int">
+    <div class="wrap">
+      <div class="folio"><span>Procedimentos e valores</span><span>Tabela demonstrativa · dezembro 2026</span></div>
+      <div class="hero-split">
+        <h1><span class="split-linha"><span>Um cardápio</span></span><span class="split-linha"><span style="--d:.1s"><em>sob medida</em>.</span></span></h1>
+        <p class="lead reveal">Cada procedimento entra no seu plano só quando faz sentido para o seu rosto. Use o simulador ao lado para montar uma estimativa e leve as suas dúvidas para a avaliação.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" style="padding-top:0">
+    <div class="wrap servicos-layout">
+      <div>
+        <div class="filtros" id="filtros-serv">
+          <button class="chip ativo" type="button" data-cat="todos">Todos</button>
+          <button class="chip" type="button" data-cat="consulta">Consulta</button>
+          <button class="chip" type="button" data-cat="toxina">Toxina</button>
+          <button class="chip" type="button" data-cat="preenchedores">Preenchedores</button>
+          <button class="chip" type="button" data-cat="bioestimuladores">Bioestimuladores</button>
+          <button class="chip" type="button" data-cat="pele">Pele e ritual</button>
+        </div>
+        <div id="cardapio"></div>
+        <p class="nota-rodape">Valores fictícios para esta demonstração. O valor final depende da avaliação e da quantidade de produto indicada.</p>
+      </div>
+      <aside class="plano-box">
+        <p class="folio">Simulador</p>
+        <h3>Meu plano</h3>
+        <p class="muted" id="plano-n" style="margin:4px 0 0;font-size:14px">0 itens</p>
+        <div id="plano-itens"></div>
+        <div class="total"><span>Estimativa</span><b id="plano-total">R$ 0</b></div>
+        <button class="btn btn-terra btn-bloco" type="button" id="plano-enviar" style="margin-top:22px">Agendar avaliação com este plano</button>
+        <p class="muted" style="font-size:12.5px;margin:12px 0 0">O plano final é definido na consulta. A avaliação (R$ 250) é abatida se o tratamento começar em até 30 dias.</p>
+      </aside>
+    </div>
+  </section>
+</main>
+<script src="js/app.js"></script>
+</body>
+</html>
