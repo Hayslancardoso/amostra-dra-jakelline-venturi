@@ -351,6 +351,20 @@
     $$('[data-conta]').forEach(function (a) { a.textContent = (a.dataset.pre || '') + '0' + (a.dataset.suf || ''); });
     var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { entrou(e.target); io.unobserve(e.target); } }); }, { threshold: 0.14, rootMargin: '0px 0px -6% 0px' });
     alvos.forEach(function (a) { io.observe(a); });
+    // garantia: o que já passou pela tela (rolagem rápida ou link para âncora) aparece mesmo sem o observer disparar
+    var pend = false;
+    function varrer() {
+      pend = false;
+      alvos = alvos.filter(function (a) {
+        if (a.classList.contains('in')) return false;
+        if (a.getBoundingClientRect().top < innerHeight) { entrou(a); io.unobserve(a); return false; }
+        return true;
+      });
+      if (!alvos.length) removeEventListener('scroll', agendar);
+    }
+    function agendar() { if (!pend) { pend = true; setTimeout(varrer, 250); } }
+    addEventListener('scroll', agendar, { passive: true });
+    addEventListener('load', agendar);
   }
   function entrou(a) {
     a.classList.add('in');
